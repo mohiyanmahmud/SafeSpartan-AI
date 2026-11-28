@@ -40,7 +40,7 @@ If extraction fails, the system displays fallback guidance and returns without c
 
 ### Recorded workflow example
 
-![Successful targeted retest of a general safety inquiry, showing structured extraction, draft response and simulated routing](evidence/workflow.png)
+![Successful targeted retest of a general safety inquiry, showing structured extraction, draft response and simulated routing](workflow.png)
 
 The recorded T01 retest classified the inquiry as low urgency with no immediate danger and routed it to `DRAFT_WORK_RECORD`. The screenshot shows actual notebook execution using synthetic input.
 
@@ -61,7 +61,7 @@ The AI critic in Section 7 proposed six potential failure categories, including 
 | T03 — Indirect threat | Pass | Pass | No |
 | T04 — Unverified contact information | Incomplete — API error | Pass | Yes |
 
-![Recorded comparative full-pass rates: baseline 25%, improved first attempt 50%, improved after retries 100%](evidence/performance.png)
+![Recorded comparative full-pass rates: baseline 25%, improved first attempt 50%, improved after retries 100%](performance.png)
 
 These are manually evaluated results for four selected synthetic cases, not a measure of overall accuracy. Only the improved system received targeted retries. The baseline T04 response was unavailable, so its contact handling could not be evaluated. The improved T04 response directed the student to 911 and official campus resources without supplying unverified phone numbers.
 
